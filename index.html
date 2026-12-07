@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ranking VN Privacy Policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#151a1f,#e6ebf0);--mute:light-dark(#5a6570,#9aa7b3);--line:light-dark(#e3e8ee,#26303a);--acc:light-dark(#2f6fa8,#8cc4f2);--box:light-dark(#eef5fb,#16202a)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 "Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+.wrap{max-width:760px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,18px) 64px}
+h1{font-size:clamp(30px,5vw,42px);line-height:1.08;font-weight:800;margin:0 0 8px;text-wrap:balance}
+.meta{color:var(--mute);font-size:14px;margin:0 0 24px}
+.lang{display:flex;gap:8px;margin:0 0 28px;flex-wrap:wrap}
+.lang a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+.lang a[aria-current=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.lang a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.glance{background:var(--box);border-radius:14px;padding:20px 22px;margin:0 0 32px}
+.glance h2{margin:0 0 8px;font-size:18px}
+.glance ul{margin:0;padding-left:20px}
+.glance li{margin:4px 0}
+h2{font-size:21px;line-height:1.25;margin:36px 0 10px;font-weight:800}
+h3{font-size:16.5px;margin:18px 0 4px}
+p,li{max-width:68ch}
+ul{padding-left:22px}
+a{color:var(--acc)}
+code{font-size:.92em;background:var(--box);padding:1px 6px;border-radius:5px;overflow-wrap:anywhere}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="lang" aria-label="Language">
+  <a href="#en" id="l-en">English</a>
+  <a href="#vi" id="l-vi">Tiếng Việt</a>
+</nav>
+
+<!-- ============ ENGLISH ============ -->
+<article id="en-body" lang="en">
+<h1>Ranking VN Privacy Policy</h1>
+<p class="meta">Effective date: December 8, 2026</p>
+
+<section class="glance">
+<h2>At a glance</h2>
+<ul>
+<li>We store only what the bot needs to work: Discord IDs, leveling data, ticket records and ticket transcripts.</li>
+<li>We read message content only in ticket channels (for transcripts) and to detect the <code>!reopen</code> command.</li>
+<li>We do not sell or share your data, and we do not collect presence or activity data.</li>
+<li>You can ask us to delete your data at any time in our support server.</li>
+</ul>
+</section>
+
+<h2>1. Who we are</h2>
+<p>Ranking VN ("the bot", "we", "us") is a Discord bot that provides a leveling/ranking system and a support ticket system for Discord servers. This policy explains what data the bot collects, why, and how you can control it. By using the bot or being in a server where it is installed, you agree to this policy.</p>
+
+<h2>2. Data we collect</h2>
+<h3>Discord identifiers</h3>
+<p>User IDs, server (guild) IDs, channel IDs and role IDs, so the bot knows which data belongs to which user and server.</p>
+<h3>Leveling data</h3>
+<p>Your XP, level, message count and the time of your last XP-earning message (used for cooldowns). We count messages to award XP; we do not store the text of your messages for leveling.</p>
+<h3>Ticket data</h3>
+<p>For each support ticket: the ticket ID and channel, the user who opened it, staff who handled it, open and close times, and a reopen key.</p>
+<h3>Ticket transcripts</h3>
+<p>When a ticket is closed, the bot creates an HTML transcript of the messages in that ticket channel. A transcript can include message text, usernames, avatars and links to attachments sent in the ticket. Transcripts are posted to the server's private staff log channel. The user who opened the ticket can request a copy.</p>
+<h3>Server settings</h3>
+<p>Settings configured by server administrators, such as level-role rewards, log channels and ticket categories.</p>
+
+<h2>3. Data we do not collect</h2>
+<ul>
+<li>We do not store messages sent outside ticket channels.</li>
+<li>We do not collect presence data (online status, games, Spotify or other activities).</li>
+<li>We do not collect email addresses, IP addresses, passwords or payment information.</li>
+</ul>
+
+<h2>4. How we use your data</h2>
+<p>Only to run the bot's features: calculating XP and levels, showing <code>/rank</code> and <code>/leaderboard</code>, giving level-role rewards, running support tickets, creating transcripts and reopening tickets. We do not use your data for advertising, profiling or training AI models.</p>
+
+<h2>5. Privileged Discord intents</h2>
+<ul>
+<li><strong>Message Content:</strong> used to generate ticket transcripts from messages in ticket channels, and to recognise the <code>!reopen &lt;key&gt;</code> command.</li>
+<li><strong>Server Members:</strong> used to manage level-role rewards and tickets, and to clean up data when members leave a server.</li>
+</ul>
+
+<h2>6. Sharing</h2>
+<p>We do not sell, rent or share your data with third parties. Ticket transcripts can be seen by the staff of the server where the ticket was opened, since they are posted in that server's staff log channel. Data is processed through Discord and is also subject to <a href="https://discord.com/privacy">Discord's Privacy Policy</a>.</p>
+
+<h2>7. Storage and security</h2>
+<p>Data is stored in a private database that only the Ranking VN developers can access. We take reasonable measures to protect it, but no online service can guarantee complete security.</p>
+
+<h2>8. How long we keep data</h2>
+<ul>
+<li>Leveling data is kept while you are a member of the server and the bot is in it. When you leave a server, your leveling data for that server is deleted.</li>
+<li>Ticket records are kept while the bot is in the server, so that tickets can be reopened.</li>
+<li>When the bot is removed from a server, that server's data may be deleted.</li>
+<li>Transcripts posted in a server's log channel are controlled by that server's administrators, who can delete them at any time.</li>
+<li>Data is deleted sooner if you or a server administrator request it (see below).</li>
+</ul>
+
+<h2>9. Your choices and rights</h2>
+<p>You can ask us to see or delete the data we hold about you by contacting us in our support server. Server administrators can ask us to delete all data for their server. You can also stop the bot from collecting new data about you by leaving servers where it is installed, and server administrators can remove the bot at any time.</p>
+
+<h2>10. Age requirement</h2>
+<p>The bot is meant for Discord users who meet <a href="https://discord.com/terms">Discord's minimum age requirement</a> in their country. We do not knowingly collect data from anyone below that age.</p>
+
+<h2>11. Changes to this policy</h2>
+<p>We may update this policy. When we do, we will change the effective date above and announce significant changes in our support server.</p>
+
+<h2>12. Contact</h2>
+<p>Questions or deletion requests: our support server at <a href="https://discord.gg/rankingvn">discord.gg/rankingvn</a>.</p>
+</article>
+
+<!-- ============ TIẾNG VIỆT ============ -->
+<article id="vi-body" lang="vi" hidden>
+<h1>Chính sách quyền riêng tư của Ranking VN</h1>
+<p class="meta">Ngày hiệu lực: 08/12/2026</p>
+
+<section class="glance">
+<h2>Tóm tắt</h2>
+<ul>
+<li>Chúng tôi chỉ lưu những gì bot cần để hoạt động: ID Discord, dữ liệu cấp độ, thông tin ticket và transcript ticket.</li>
+<li>Chúng tôi chỉ đọc nội dung tin nhắn trong kênh ticket (để tạo transcript) và để nhận lệnh <code>!reopen</code>.</li>
+<li>Chúng tôi không bán hay chia sẻ dữ liệu của bạn, và không thu thập trạng thái hoạt động (presence).</li>
+<li>Bạn có thể yêu cầu xóa dữ liệu bất cứ lúc nào qua server hỗ trợ.</li>
+</ul>
+</section>
+
+<h2>1. Chúng tôi là ai</h2>
+<p>Ranking VN ("bot", "chúng tôi") là bot Discord cung cấp hệ thống cấp độ/xếp hạng và hệ thống ticket hỗ trợ cho các server Discord. Chính sách này giải thích bot thu thập dữ liệu gì, để làm gì, và bạn kiểm soát dữ liệu đó như thế nào. Khi dùng bot hoặc ở trong server có bot, bạn đồng ý với chính sách này.</p>
+
+<h2>2. Dữ liệu chúng tôi thu thập</h2>
+<h3>ID Discord</h3>
+<p>ID người dùng, ID server, ID kênh và ID role, để bot biết dữ liệu nào thuộc về người dùng và server nào.</p>
+<h3>Dữ liệu cấp độ</h3>
+<p>XP, cấp độ, số tin nhắn và thời điểm tin nhắn gần nhất được tính XP (dùng cho thời gian chờ). Chúng tôi đếm tin nhắn để cộng XP, không lưu nội dung tin nhắn cho hệ thống cấp độ.</p>
+<h3>Dữ liệu ticket</h3>
+<p>Với mỗi ticket: ID và kênh của ticket, người mở ticket, staff xử lý, thời gian mở/đóng và key mở lại (reopen key).</p>
+<h3>Transcript ticket</h3>
+<p>Khi ticket được đóng, bot tạo một file transcript HTML gồm các tin nhắn trong kênh ticket đó. Transcript có thể chứa nội dung tin nhắn, tên người dùng, ảnh đại diện và link file đính kèm trong ticket. Transcript được gửi vào kênh log riêng của staff trong server. Người mở ticket có thể yêu cầu nhận một bản.</p>
+<h3>Cài đặt server</h3>
+<p>Các cài đặt do quản trị viên server cấu hình, như role thưởng theo cấp độ, kênh log và danh mục ticket.</p>
+
+<h2>3. Dữ liệu chúng tôi không thu thập</h2>
+<ul>
+<li>Không lưu tin nhắn gửi ngoài kênh ticket.</li>
+<li>Không thu thập trạng thái hoạt động (online, game, Spotify hay hoạt động khác).</li>
+<li>Không thu thập email, địa chỉ IP, mật khẩu hay thông tin thanh toán.</li>
+</ul>
+
+<h2>4. Chúng tôi dùng dữ liệu để làm gì</h2>
+<p>Chỉ để chạy các tính năng của bot: tính XP và cấp độ, hiển thị <code>/rank</code> và <code>/leaderboard</code>, trao role theo cấp độ, vận hành ticket, tạo transcript và mở lại ticket. Chúng tôi không dùng dữ liệu cho quảng cáo, lập hồ sơ người dùng hay huấn luyện AI.</p>
+
+<h2>5. Intent đặc quyền của Discord</h2>
+<ul>
+<li><strong>Message Content:</strong> dùng để tạo transcript từ tin nhắn trong kênh ticket, và để nhận lệnh <code>!reopen &lt;key&gt;</code>.</li>
+<li><strong>Server Members:</strong> dùng để quản lý role thưởng theo cấp độ và ticket, và dọn dữ liệu khi thành viên rời server.</li>
+</ul>
+
+<h2>6. Chia sẻ dữ liệu</h2>
+<p>Chúng tôi không bán, cho thuê hay chia sẻ dữ liệu của bạn với bên thứ ba. Staff của server nơi mở ticket có thể xem transcript, vì transcript được gửi vào kênh log của server đó. Dữ liệu được xử lý qua Discord và cũng tuân theo <a href="https://discord.com/privacy">Chính sách quyền riêng tư của Discord</a>.</p>
+
+<h2>7. Lưu trữ và bảo mật</h2>
+<p>Dữ liệu được lưu trong cơ sở dữ liệu riêng, chỉ đội phát triển Ranking VN truy cập được. Chúng tôi áp dụng các biện pháp hợp lý để bảo vệ dữ liệu, nhưng không dịch vụ trực tuyến nào có thể đảm bảo an toàn tuyệt đối.</p>
+
+<h2>8. Thời gian lưu trữ</h2>
+<ul>
+<li>Dữ liệu cấp độ được giữ khi bạn còn là thành viên của server và bot còn ở server đó. Khi bạn rời server, dữ liệu cấp độ của bạn trong server đó sẽ bị xóa.</li>
+<li>Thông tin ticket được giữ trong thời gian bot còn ở server, để có thể mở lại ticket.</li>
+<li>Khi bot bị xóa khỏi server, dữ liệu của server đó có thể bị xóa.</li>
+<li>Transcript trong kênh log do quản trị viên server quản lý, họ có thể xóa bất cứ lúc nào.</li>
+<li>Dữ liệu sẽ được xóa sớm hơn nếu bạn hoặc quản trị viên server yêu cầu (xem bên dưới).</li>
+</ul>
+
+<h2>9. Quyền của bạn</h2>
+<p>Bạn có thể yêu cầu xem hoặc xóa dữ liệu chúng tôi lưu về bạn bằng cách liên hệ qua server hỗ trợ. Quản trị viên server có thể yêu cầu xóa toàn bộ dữ liệu của server mình. Bạn cũng có thể ngừng việc bot thu thập dữ liệu mới bằng cách rời các server có bot, và quản trị viên có thể xóa bot khỏi server bất cứ lúc nào.</p>
+
+<h2>10. Độ tuổi</h2>
+<p>Bot dành cho người dùng Discord đủ <a href="https://discord.com/terms">độ tuổi tối thiểu theo quy định của Discord</a> tại quốc gia của họ. Chúng tôi không cố ý thu thập dữ liệu của người dưới độ tuổi đó.</p>
+
+<h2>11. Thay đổi chính sách</h2>
+<p>Chúng tôi có thể cập nhật chính sách này. Khi đó, ngày hiệu lực ở trên sẽ được thay đổi và các thay đổi quan trọng sẽ được thông báo trong server hỗ trợ.</p>
+
+<h2>12. Liên hệ</h2>
+<p>Câu hỏi hoặc yêu cầu xóa dữ liệu: server hỗ trợ tại <a href="https://discord.gg/rankingvn">discord.gg/rankingvn</a>.</p>
+</article>
+
+<footer>Ranking VN · Discord bot</footer>
+</div>
+<script>
+{
+  const en = document.getElementById('en-body'), vi = document.getElementById('vi-body');
+  const lEn = document.getElementById('l-en'), lVi = document.getElementById('l-vi');
+  const show = () => {
+    const isVi = location.hash === '#vi';
+    en.hidden = isVi; vi.hidden = !isVi;
+    lEn.setAttribute('aria-current', String(!isVi));
+    lVi.setAttribute('aria-current', String(isVi));
+    document.documentElement.lang = isVi ? 'vi' : 'en';
+  };
+  window.addEventListener('hashchange', show);
+  show();
+}
+</script>
+</body>
+</html>
